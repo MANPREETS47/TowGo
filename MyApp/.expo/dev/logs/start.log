@@ -1,0 +1,12 @@
+{"_e":"root:init","_t":1783085804004,"format":"v0-jsonl","version":"56.1.18"}
+{"_e":"env:mode","_t":1783085804005,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1783085804007,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1783085804261,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../../../app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1783085804597,"serverRoot":"../../..","projectRoot":"../../..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:instantiate","_t":1783085808415,"atlas":false,"workers":10,"host":"::","port":8081}
+{"_e":"root:init","_t":1783085911500,"format":"v0-jsonl","version":"56.1.18"}
+{"_e":"env:mode","_t":1783085911501,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1783085911503,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1783085911681,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../../../app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1783085911917,"serverRoot":"../../..","projectRoot":"../../..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:instantiate","_t":1783085915149,"atlas":false,"workers":10,"host":"::","port":8085}
