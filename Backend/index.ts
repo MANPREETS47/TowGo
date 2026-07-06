@@ -1,7 +1,7 @@
 import express, {Request, Response} from 'express';
 import cors from 'cors';
 import dotenv from 'dotenv';
-import {connectDB} from './utils/db.ts';
+import {connectDB} from './utils/db';
 import helmet from 'helmet';
 import morgan from 'morgan';
 
