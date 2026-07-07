@@ -1,0 +1,9 @@
+# Get http://localhost:5000/health
+
+Post http://localhost:5000/api/auth/login
+Content-Type: application/json
+
+{
+    "name": "manpreet",
+    "phonenumber": "1234567890"
+}
