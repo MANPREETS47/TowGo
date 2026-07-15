@@ -1,11 +1,14 @@
 import { Request, Response, NextFunction } from "express";
-// import * as authService from "../services/auth.service";
+import * as authService from "../services/auth.service";
+import { UserModel } from "../models/user.models";
 
-export const login = async (req: Request, res: Response, next: NextFunction) => {
+export const signup = async (req: Request, res: Response, next: NextFunction) => {
     try {
-        // const user = await authService.authenticateUser(req.body);
-        const user = req.body;
-        res.status(200).json({ user });
+        const phoneNumber = req.body.phoneNumber;
+        const user = await UserModel.findOne({ phoneNumber });
+        if (user) {
+            return res.status(400).json({ message: "Phone number already linked with an user" });
+        }
     } catch (error) {
         next(error);
     }

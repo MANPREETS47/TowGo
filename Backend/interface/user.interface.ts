@@ -11,7 +11,7 @@ export interface User extends Document{
     _id: Types.ObjectId;
     email?: string;
     name?: string;
-    phonenumber: string;
+    phoneNumber: string;
     createdAt: Date;
     updatedAt: Date;
     savedAddresses: SavedAddress[];
